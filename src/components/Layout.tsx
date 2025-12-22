@@ -19,7 +19,7 @@ const Layout = ({ children }: LayoutProps) => {
     <div className="min-h-screen flex flex-col">
       {/* Disclaimer strip above header */}
       <div className="w-full bg-yellow-100 text-yellow-900 text-center py-2 text-sm font-medium shadow-sm z-50">
-        Disclaimer: Buzz Light Fiber is a registered business. For assistance, call our Toll-Free Number (TFN): <a href="tel:8886329585" className="underline font-semibold">(888) 632-9585</a>.
+        Disclaimer: Buzz Light Fiber is a registered business. For assistance, call our Toll-Free Number (TFN): <a href="tel:8333190063" className="underline font-semibold">(833) 319-0063</a>.
       </div>
       <Navbar />
       <main className="flex-grow">{children}</main>

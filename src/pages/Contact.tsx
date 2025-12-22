@@ -253,7 +253,7 @@ const Contact = () => {
               <a href="tel:8886329585" className="w-full">
                 <Button className="w-full bg-gradient-to-r from-primary to-accent text-white">
                   <Phone className="w-4 h-4 mr-2" />
-                  (888) 632-9585
+                  (833) 319-0063
                 </Button>
               </a>
             </Card>

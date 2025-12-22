@@ -150,7 +150,7 @@ const Plans = () => {
                   </ul>
 
                   {/* CTA Button */}
-                  <a href="tel:8886329585" className="w-full">
+                  <a href="tel:8333190063" className="w-full">
                     <Button
                       className={`w-full ${
                         plan.popular

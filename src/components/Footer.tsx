@@ -50,9 +50,13 @@ const Footer = () => {
               Your independent guide to cable, internet, and streaming assistance. Get the help you need without the hassle.
             </p>
             <div className="mb-6 space-y-2">
-              <a href="tel:8886329585" className="flex items-center space-x-2 text-primary hover:text-accent transition-colors">
+              <a href="tel:8333190063" className="flex items-center space-x-2 text-primary hover:text-accent transition-colors">
                 <Phone className="w-4 h-4" />
-                <span className="font-semibold">(888) 632-9585</span>
+                <span className="font-semibold">(833) 319-0063</span>
+              </a>
+              <a href="tel:8336190239" className="flex items-center space-x-2 text-primary hover:text-accent transition-colors">
+                <Phone className="w-4 h-4" />
+                <span className="font-semibold">(833) 619-0239</span>
               </a>
               <a href="mailto:buzzlightfiber@gmail.com" className="flex items-center space-x-2 text-primary hover:text-accent transition-colors">
                 <Mail className="w-4 h-4" />

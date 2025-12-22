@@ -82,9 +82,9 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <a href="tel:8886329585">
+            <a href="tel:8333190063">
               <Button className="bg-gradient-to-r from-primary to-accent hover:opacity-90 text-white font-semibold px-6">
-                Get Assistance
+                (833) 319-0063
               </Button>
             </a>
           </div>
@@ -129,11 +129,11 @@ const Navbar = () => {
                   </motion.div>
                 ))}
                 <Button className="w-full bg-gradient-to-r from-primary to-accent text-white mt-4">
-                  Get Assistance
+                  (833) 319-0063
                 </Button>
-                <a href="tel:8886329585" className="w-full">
+                <a href="tel:8336190239" className="w-full">
                   <Button className="w-full bg-gradient-to-r from-primary to-accent text-white mt-2">
-                    (888) 632-9585
+                    (833) 619-0239
                   </Button>
                 </a>
               </div>

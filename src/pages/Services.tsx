@@ -121,7 +121,7 @@ const Services = () => {
                   </ul>
 
                   {/* CTA */}
-                  <a href="tel:8886329585" className="w-full">
+                  <a href="tel:8333190063" className="w-full">
                     <Button
                       variant="outline"
                       className="w-full group-hover:bg-primary/10 group-hover:border-primary/50 transition-all"
@@ -226,7 +226,7 @@ const Services = () => {
                 Get expert guidance for your cable, internet, and streaming needs. Our team is ready to help.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="tel:8886329585">
+                <a href="tel:8333190063">
                   <Button size="lg" className="bg-gradient-to-r from-primary to-accent hover:opacity-90 text-white">
                     Get Assistance
                   </Button>
